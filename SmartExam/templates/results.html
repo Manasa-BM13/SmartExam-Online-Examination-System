@@ -1,0 +1,50 @@
+
+{% extends "base.html" %}
+
+{% block title %}Results{% endblock %}
+
+{% block content %}
+
+<div class="results-section">
+
+    <h2 class="mb-4">Examination Results</h2>
+
+    <div class="table-responsive">
+        <table class="table table-hover results-table">
+            <thead>
+                <tr>
+                    <th>Student</th>
+                    <th>Exam</th>
+                    <th>Score</th>
+                    <th>Submitted</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                {% for r in results %}
+                <tr class="result-row"
+                    onclick="window.location.href='{{ url_for('result_detail', attempt_id=r.id) }}'"
+                    tabindex="0"
+                    role="link"
+                    onkeydown="if(event.key === 'Enter') this.click();">
+
+                    <td>{{ r.student }}</td>
+                    <td>{{ r.exam }}</td>
+                    <td><span class="score-badge">{{ r.score }}</span></td>
+                    <td>{{ r.submitted_at }}</td>
+                </tr>
+                {% else %}
+                <tr>
+                    <td colspan="4">No submitted results yet.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <a class="btn btn-outline-secondary"
+       href="{{ url_for('admin_dashboard') }}">Back</a>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,171 @@
+body { background:#f5f7fb; min-height:100vh; }
+.hero { background:linear-gradient(135deg,#e8f0ff,#fff); margin-top:3vh; }
+.form-card { max-width:520px; margin:3rem auto; padding:2rem; background:white; border-radius:16px; box-shadow:0 8px 28px #1b376014; }
+.card { border:0; border-radius:14px; }
+.stat { background:white; padding:1.5rem; border-radius:14px; box-shadow:0 5px 20px #1b376010; color:#172b4d; }
+.stat h3 { font-weight:700; }
+.option { display:block; padding:7px 0; }
+.option input { margin-right:8px; }
+.webcam { width:100%; max-width:360px; border-radius:12px; background:#111; }
+.timer { font-size:1.4rem; font-weight:700; color:#b42318; }
+
+/* Results Section */
+.results-section {
+    background: linear-gradient(135deg, #eef2ff, #f0fdf4);
+    padding: 25px;
+    border-radius: 16px;
+}
+
+/* Results Heading */
+.results-section h2 {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+/* Results Table */
+.results-section table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #1b376015;
+}
+
+.results-section thead {
+    background: #1e40af;
+    color: white;
+}
+
+.results-section tbody tr:hover {
+    background: #eff6ff;
+}
+
+/* Score */
+.score-badge {
+    background: #dcfce7;
+    color: #166534;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+/* Pass Status */
+.status-pass {
+    background: #dcfce7;
+    color: #15803d;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* Fail Status */
+.status-fail {
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 6px 12px;
+    border-radius: 20px;
+}
+
+/* ADMIN RESULTS SECTION */
+.results-section {
+    background: linear-gradient(135deg, #eef2ff, #f0fdf4);
+    padding: 25px;
+    border-radius: 18px;
+    margin-top: 20px;
+}
+
+/* RESULTS HEADING */
+.results-section h2 {
+    color: #1e3a8a;
+    font-weight: 700;
+}
+
+/* RESULTS TABLE */
+.results-table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 20px rgba(30, 64, 175, 0.12);
+}
+
+/* BLUE TABLE HEADER */
+.results-table thead th {
+    background: #1e40af !important;
+    color: white !important;
+    padding: 16px;
+    border: none;
+}
+
+/* TABLE CELLS */
+.results-table tbody td {
+    padding: 16px;
+    color: #263653;
+    vertical-align: middle;
+}
+
+/* CLICKABLE ROW */
+.result-row {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* HOVER COLOUR */
+.results-table tbody tr.result-row:hover {
+    background: #dbeafe !important;
+    transform: scale(1.005);
+}
+
+/* SCORE BADGE */
+.score-badge {
+    display: inline-block;
+    background: #dcfce7;
+    color: #166534;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+/* Admin Results Design */
+.results-section {
+    background: linear-gradient(135deg, #e0e7ff, #dcfce7) !important;
+    padding: 25px;
+    border-radius: 18px;
+}
+
+.results-section h2 {
+    color: #1e3a8a !important;
+    font-weight: 700;
+}
+
+.results-table {
+    width: 100%;
+    background: white !important;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.results-table thead th {
+    background: #1e40af !important;
+    color: white !important;
+    padding: 18px !important;
+}
+
+.results-table tbody td {
+    background: white !important;
+    padding: 18px !important;
+}
+
+.results-table tbody tr.result-row:hover td {
+    background: #bfdbfe !important;
+}
+
+.results-table tbody tr.result-row {
+    cursor: pointer;
+}
+
+.score-badge {
+    background: #bbf7d0 !important;
+    color: #166534 !important;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+}

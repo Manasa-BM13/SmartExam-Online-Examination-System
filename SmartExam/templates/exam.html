@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block title %}{{ exam.title }}{% endblock %}
+{% block content %}<div class="d-flex justify-content-between align-items-center"><h2>{{ exam.title }}</h2><div class="timer" id="timer" data-minutes="{{ exam.duration_minutes }}">{{ exam.duration_minutes }}:00</div></div>
+<div class="alert alert-info">Allow webcam access if you agree to face-presence monitoring. Only detection status is stored; webcam frames are processed and not saved.</div>
+<div class="row g-3 mb-3"><div class="col-md-5"><video id="webcam" autoplay playsinline muted class="webcam"></video><canvas id="capture" class="d-none"></canvas><p id="faceStatus" class="small text-muted mt-2">Webcam not started.</p><button type="button" class="btn btn-outline-primary btn-sm" id="startCamera">Start webcam</button></div></div>
+<form method="post" id="examForm">
+{% for q in questions %}<div class="card mb-3"><div class="card-body"><h5>{{ loop.index }}. {{ q.question_text }}</h5>
+{% for n in range(1,5) %}<label class="option"><input type="radio" name="q_{{ q.id }}" value="{{ n }}"> {{ q['option' ~ n] }}</label>{% endfor %}
+</div></div>{% else %}<p>No questions have been added. Contact your teacher.</p>{% endfor %}
+<button class="btn btn-success btn-lg" type="submit" {% if not questions %}disabled{% endif %}>Submit Exam</button>
+</form>
+<script>window.SMARTEXAM_ATTEMPT_ID={{ attempt_id|tojson }};</script>
+<script src="{{ url_for('static', filename='js/face_detection.js') }}"></script>
+{% endblock %}

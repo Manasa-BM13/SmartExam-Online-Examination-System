@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block title %}Create Exam{% endblock %}
+{% block content %}<div class="form-card"><h2>Create Examination</h2><form method="post">
+<label class="form-label mt-3">Exam title</label><input class="form-control mb-3" name="title" required>
+<label class="form-label">Duration (minutes)</label><input class="form-control mb-4" type="number" name="duration" value="30" min="1" max="240" required>
+<button class="btn btn-primary">Create and Add Questions</button></form></div>{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% block title %}Admin Dashboard{% endblock %}
+{% block content %}<div class="d-flex justify-content-between align-items-center mb-4"><h2>Admin Dashboard</h2>
+<a class="btn btn-primary" href="{{ url_for('create_exam') }}">+ Create Exam</a></div>
+<div class="row g-3 mb-4"><div class="col-md-4"><div class="stat"><h3>{{ students }}</h3><span>Registered students</span></div></div>
+<div class="col-md-4"><a class="stat d-block text-decoration-none" href="{{ url_for('results') }}"><h3>Results</h3><span>View submitted exams</span></a></div></div>
+<h4>Examinations</h4><div class="table-responsive"><table class="table table-striped"><thead><tr><th>Exam</th><th>Duration</th><th>Attempts</th><th>Status</th><th>Actions</th></tr></thead><tbody>
+{% for e in exams %}<tr><td>{{ e.title }}</td><td>{{ e.duration_minutes }} min</td><td>{{ e.attempts }}</td><td>{{ 'Active' if e.is_active else 'Inactive' }}</td>
+<td><a class="btn btn-sm btn-outline-primary" href="{{ url_for('manage_questions', exam_id=e.id) }}">Questions</a>
+<form class="d-inline" method="post" action="{{ url_for('toggle_exam', exam_id=e.id) }}"><button class="btn btn-sm btn-outline-secondary">Toggle</button></form></td></tr>
+{% else %}<tr><td colspan="5">No exams created yet.</td></tr>{% endfor %}
+</tbody></table></div>{% endblock %}

@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block title %}Student Dashboard{% endblock %}
+{% block content %}<h2 class="mb-4">Student Dashboard</h2><div class="row g-3">
+{% for exam in exams %}<div class="col-md-6"><div class="card h-100 shadow-sm"><div class="card-body">
+<h5>{{ exam.title }}</h5><p class="text-muted">{{ exam.duration_minutes }} minutes</p>
+<a class="btn btn-primary" href="{{ url_for('take_exam', exam_id=exam.id) }}">Start Exam</a>
+</div></div></div>{% else %}<p>No active exams are available yet.</p>{% endfor %}
+</div>{% endblock %}

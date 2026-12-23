@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}SmartExam - Home{% endblock %}
+{% block content %}
+<section class="hero p-5 rounded-4 text-center">
+<h1 class="display-5 fw-bold">SmartExam</h1>
+<p class="lead">Online Examination System with Webcam Face Detection</p>
+<p class="text-muted">Attend exams online, manage assessments and view results.</p>
+<a class="btn btn-primary btn-lg me-2" href="{{ url_for('register') }}">Create Student Account</a>
+<a class="btn btn-outline-primary btn-lg" href="{{ url_for('login') }}">Login</a>
+</section>
+{% endblock %}

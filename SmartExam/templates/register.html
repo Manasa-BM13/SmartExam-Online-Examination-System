@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Register{% endblock %}
+{% block content %}<div class="form-card"><h2 class="mb-4">Student Registration</h2>
+<form method="post"><label class="form-label">Full name</label><input class="form-control mb-3" name="name" required>
+<label class="form-label">Email</label><input class="form-control mb-3" type="email" name="email" required>
+<label class="form-label">Password (minimum 6 characters)</label><input class="form-control mb-4" type="password" name="password" minlength="6" required>
+<button class="btn btn-primary w-100">Register</button></form></div>{% endblock %}
